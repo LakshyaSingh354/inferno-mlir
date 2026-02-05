@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # 1. Define Paths
-LLVM_BUILD_DIR="/Users/lakshya/Programming/AI/Projects/inferno-llvm/llvm-project/build"
+LLVM_BUILD_DIR="${LLVM_BUILD_DIR:-your/path/to/llvm-project/build}"
 MLIR_OPT="$LLVM_BUILD_DIR/bin/mlir-opt"
 MLIR_TRANSLATE="$LLVM_BUILD_DIR/bin/mlir-translate"
 CLANG="$LLVM_BUILD_DIR/bin/clang++"

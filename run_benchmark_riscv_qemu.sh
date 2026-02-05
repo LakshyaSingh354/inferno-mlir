@@ -1,7 +1,6 @@
 #!/bin/bash
 set -euo pipefail
 
-# 1. Define Paths
 LLVM_BUILD_DIR="${LLVM_BUILD_DIR:-your/path/to/llvm-project/build}"
 MLIR_OPT="$LLVM_BUILD_DIR/bin/mlir-opt"
 MLIR_TRANSLATE="$LLVM_BUILD_DIR/bin/mlir-translate"
@@ -56,7 +55,6 @@ CXXFLAGS=(--target="$TARGET" --sysroot "$RISCV_SYSROOT" -O3 -stdlib=libstdc++)
 $CLANG "${CXXFLAGS[@]}" "${GCC_TOOLCHAIN_FLAGS[@]}" build-benchmark/matmul_base.ll benchmark.cpp -o bench_base.riscv
 $CLANG "${CXXFLAGS[@]}" "${GCC_TOOLCHAIN_FLAGS[@]}" build-benchmark/matmul_tiled.ll benchmark.cpp -o bench_tiled.riscv
 
-# Run with QEMU user-mode (use sysroot for dynamic linker + libs)
 echo "--------------------------------"
 echo ">>> RUNNING BASELINE (No Tiling)"
 "$QEMU_BIN" -L "$RISCV_SYSROOT" ./build-benchmark/bench_base.riscv
