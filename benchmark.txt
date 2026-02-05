@@ -1,0 +1,67 @@
+--------------------------------
+4096 x 4096
+--------------------------------
+>>> RUNNING BASELINE (No Tiling)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 21725.3 s
+Average time: 2172.53 s
+C[0] = 8192
+--------------------------------
+>>> RUNNING INFERNO OPTIMIZED (Tiled)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 130.358 s
+Average time: 13.0358 s
+C[0] = 8192
+
+--------------------------------
+2048 x 2048
+--------------------------------
+>>> RUNNING BASELINE (No Tiling)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 235.497 s
+Average time: 23.5497 s
+C[0] = 45056
+--------------------------------
+>>> RUNNING INFERNO OPTIMIZED (Tiled)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 13.5102 s
+Average time: 1.35102 s
+C[0] = 45056
+
+--------------------------------
+1024 x 1024
+--------------------------------
+>>> RUNNING BASELINE (No Tiling)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 12.2187 s
+Average time: 1.22187 s
+C[0] = 22528
+--------------------------------
+>>> RUNNING INFERNO OPTIMIZED (Tiled)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 1.28116 s
+Average time: 0.128116 s
+C[0] = 22528
+
+--------------------------------
+512 x 512
+--------------------------------
+>>> RUNNING BASELINE (No Tiling)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 1.28363 s
+Average time: 0.128363 s
+C[0] = 11264
+--------------------------------
+>>> RUNNING INFERNO OPTIMIZED (Tiled)
+Running Warmup...
+Running Benchmark...
+Total time (10 runs): 0.134648 s
+Average time: 0.0134648 s
+C[0] = 11264
